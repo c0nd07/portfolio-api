@@ -1,0 +1,50 @@
+[
+  {
+    "slug": "portfolio-api",
+    "title": "Portfolio API (cPanel Flask)",
+    "summary": "Lightweight Flask API used to serve project data to a static Astro frontend without hardcoding content.",
+    "tags": ["Python", "Flask", "cPanel", "Backend"],
+    "status": "Stable",
+    "url": "https://www.bootdir.io/api/health",
+    "date": "2025-12-25",
+
+    "repo": "https://github.com/c0nd07/portfolio-api",
+
+    "problem": "I wanted a clean way to serve project data to a static frontend without hardcoding content directly into Astro. The system needed to remain simple, run reliably on shared hosting, and still allow projects to be updated dynamically without rebuilding the frontend each time.",
+
+    "approach": "I chose Flask as a lightweight Python framework to build a simple API and deepen my familiarity with backend development. To avoid unnecessary operational overhead, I deliberately skipped a database and used a JSON-backed data model, which is sufficient for this use case and easy to maintain. The frontend consumes this data at build time in Astro, keeping the site static while still data-driven. Hosting the API via cPanel and Passenger allowed me to deploy quickly on shared hosting without introducing additional infrastructure complexity.",
+
+    "features": [
+      "Single /projects endpoint returning structured project metadata",
+      "JSON file used as a simple, transparent data store",
+      "Projects can be updated independently of the frontend code",
+      "Build-time data fetching keeps the site static but data-driven",
+      "No unnecessary runtime dependencies or services"
+    ],
+
+    "safety": [
+      "Read-only API with no write or modification capabilities",
+      "No user input or query parameters accepted",
+      "Authentication intentionally excluded to reduce exposure",
+      "No live offensive functionality; offensive work is lab-only and documented separately"
+    ],
+
+    "lessons": [
+      "Clear separation of frontend and backend responsibilities",
+      "Static versus dynamic trade-offs in modern web workflows",
+      "Deployment methods and constraints on shared hosting",
+      "The importance of simplicity and avoiding overengineering",
+      "Practical certificate management and using Cloudflare to handle HTTPS"
+    ]
+  },
+
+  {
+    "slug": "eventlog-triage",
+    "title": "Windows Event Log Triage (WIP)",
+    "summary": "Planned tool to parse exported Windows EVTX logs and highlight suspicious patterns for rapid triage.",
+    "tags": ["Python", "Windows", "Detection"],
+    "status": "WIP",
+    "url": "https://github.com/c0nd07/eventlog-triage",
+    "date": "2026-01-05"
+  }
+]
